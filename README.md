@@ -4,6 +4,8 @@ English | [中文](README.zh.md)
 
 > **TL;DR** — DeepSeek Harness went from 0 to 1 in about two months not because the code was written fast, but because of a repeatable engineering method: **adopt** a mature plugin kernel (vendor Cordis) instead of reinventing one, **record** every decision with its rejected alternatives (Agent Notes), **externalize** engineering judgment into skills, and **turn** bugs into process fixes (postmortems). This repo reconstructs that method from the source — ~8,600 files, 2,124 Agent Notes, 11 dev skills, 4 postmortems — and distills it into copy-paste checklists.
 
+> **These aren't invented best practices.** The `skills/` here are distilled from `.agents/skills/` — the skills DeepSeek's development workflow **actually used to build the harness itself** (code review, prose standards, chain-of-thought-leakage trimming, and more). They shipped in the repo, not in a blog post: you can read the originals and copy them directly.
+
 ## The method: a four-layer loop
 
 | Layer | Action | In one sentence | Evidence |
