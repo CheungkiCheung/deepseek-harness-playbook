@@ -1,5 +1,7 @@
 # DeepSeek Harness Playbook
 
+> **TL;DR** — DeepSeek Harness went from 0 to 1 in about two months not because the code was written fast, but because of a repeatable engineering method: **adopt** a mature plugin kernel (vendor Cordis) instead of reinventing one, **record** every decision with its rejected alternatives (Agent Notes), **externalize** engineering judgment into skills, and **turn** bugs into process fixes (postmortems). This repo reconstructs that method from the source — ~8,600 files, 2,124 Agent Notes, 11 dev skills, 4 postmortems — and distills it into copy-paste checklists.
+
 > 从 DeepSeek Harness 的源码与开发现场，复原「两个月从 0 到 1」的可复制方法论。
 
 DeepSeek Harness（`dsh`）两个月从 0 到 1，**不是因为代码写得快，而是因为它有一套可复制的工程方法**。这个仓库不是翻译它的 README，而是从它 **约 8600 个文件、2124 条 Agent Note、11 个开发 skill、4 篇 postmortem** 里，把这条方法论**复原**出来，并提炼成你能直接抄的清单。
